@@ -1,0 +1,13 @@
+{
+  "name": "veloprotect",
+  "version": "1.0.0",
+  "description": "Discord anti-raid bot for protecting servers from spam, ping spam, and mass joins.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
